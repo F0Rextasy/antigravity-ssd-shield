@@ -109,7 +109,7 @@ export function hasSafeRedirection(cmd) {
 }
 
 export function isAlreadyShielded(cmd) {
-  return cmd.includes(SHIELD_MARKER) || cmd.includes('--cmd-b64');
+  return cmd.includes('--cmd-b64') && /runner\.mjs/i.test(cmd);
 }
 
 export function classifyCommand(command, { isDaemon = false } = {}) {

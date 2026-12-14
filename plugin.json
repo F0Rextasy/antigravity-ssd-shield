@@ -1,7 +1,7 @@
 {
   "name": "antigravity-ssd-shield",
   "displayName": "Antigravity SSD Shield",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Stops O(T^2) SSD write amplification from Antigravity task-*.log rewrites using a deterministic PreToolUse hook, capped log redirection, and session rules.",
   "logo": "assets/logo.svg",
   "author": {

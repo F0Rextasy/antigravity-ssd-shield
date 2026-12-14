@@ -73,6 +73,20 @@ test('is idempotent and never double-wraps already shielded commands', () => {
   assert.deepEqual(res, { decision: 'allow' });
 });
 
+test('does not skip commands merely containing antigravity-ssd-shield in a path', () => {
+  const res = evaluateHookPayload(
+    {
+      toolCall: {
+        name: 'run_command',
+        args: { CommandLine: 'cd /tmp/antigravity-ssd-shield && npm test' },
+      },
+    },
+    { mode: 'hybrid', runnerPath: RUNNER_SCRIPT },
+  );
+  assert.equal(res.decision, 'allow');
+  assert.ok(res.overwrite?.CommandLine?.includes('--cmd-b64'));
+});
+
 test('denies unbounded recursive search commands in hybrid mode', () => {
   for (const cmd of [
     'rg "secret_key"',
