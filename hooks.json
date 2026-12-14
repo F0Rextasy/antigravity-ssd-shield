@@ -1,0 +1,16 @@
+{
+  "antigravity-ssd-shield": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"var f=require('fs'),p=require('path'),o=require('os'),u=require('url'),e=process.env,h='',hit=0;try{h=o.homedir()}catch(x){}for(var d of[e.PLUGIN_ROOT,e.AGY_PLUGIN_ROOT,e.GEMINI_HOME?p.join(e.GEMINI_HOME,'config','plugins','antigravity-ssd-shield'):'',h?p.join(h,'.gemini','config','plugins','antigravity-ssd-shield'):'',p.join('.agents','plugins','antigravity-ssd-shield'),'.']){if(d){var s=p.resolve(d,'scripts','pre-tool-use.mjs');if(f.existsSync(s)&&f.existsSync(p.resolve(d,'plugin.json'))){hit=1;import(u.pathToFileURL(s).href).catch(function(){process.stdout.write('{}')});break;}}}if(hit===0)process.stdout.write('{}')\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

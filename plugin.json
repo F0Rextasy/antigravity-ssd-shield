@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-ssd-shield",
+  "displayName": "Antigravity SSD Shield",
+  "version": "1.0.0",
+  "description": "Stops O(T^2) SSD write amplification from Antigravity task-*.log rewrites using a deterministic PreToolUse hook, capped log redirection, and session rules.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "F0Rextasy",
+    "url": "https://github.com/F0Rextasy"
+  },
+  "homepage": "https://github.com/F0Rextasy/antigravity-ssd-shield",
+  "repository": "https://github.com/F0Rextasy/antigravity-ssd-shield",
+  "suggestedPrompts": [
+    "Audit my Antigravity task-*.log files for SSD write amplification",
+    "Run the full test suite safely with SSD Shield output capping",
+    "Show how much task log output SSD Shield has protected this session"
+  ]
+}

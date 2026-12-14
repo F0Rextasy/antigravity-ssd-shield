@@ -1,0 +1,29 @@
+{
+  "name": "antigravity-ssd-shield",
+  "version": "1.0.0",
+  "description": "Deterministic PreToolUse hook & output shield that stops Google Antigravity's O(T^2) task-*.log SSD write amplification across Windows, macOS, and Linux.",
+  "type": "module",
+  "license": "MIT",
+  "author": "F0Rextasy",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/F0Rextasy/antigravity-ssd-shield.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "audit": "node scripts/audit.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "ssd",
+    "write-amplification",
+    "plugin",
+    "hook",
+    "nvme",
+    "tbw"
+  ]
+}

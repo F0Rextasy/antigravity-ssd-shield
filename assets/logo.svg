@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Antigravity SSD Shield Logo">
+  <defs>
+    <linearGradient id="bg" x1="12" y1="10" x2="116" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="28" y1="20" x2="100" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="42" y1="42" x2="86" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded square badge with ~10% safe margin -->
+  <rect x="10" y="10" width="108" height="108" rx="24" fill="url(#bg)" stroke="#1E293B" stroke-width="2.5"/>
+
+  <!-- Outer Shield -->
+  <path d="M64 22 L98 35 V62 C98 83.5 83.5 99.5 64 106 C44.5 99.5 30 83.5 30 62 V35 Z"
+        fill="url(#chip)" stroke="url(#shield)" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- NVMe / SSD Module Bars -->
+  <rect x="44" y="45" width="40" height="24" rx="4" fill="#0B1220" stroke="#38BDF8" stroke-width="2.2"/>
+  <!-- SSD NAND blocks -->
+  <rect x="49" y="50" width="10" height="14" rx="1.8" fill="#10B981"/>
+  <rect x="62" y="50" width="10" height="14" rx="1.8" fill="#10B981" fill-opacity="0.72"/>
+  <rect x="75" y="50" width="4" height="14" rx="1.2" fill="#38BDF8"/>
+
+  <!-- Write-Brake Flatline Curve (tamed O(T^2) -> O(1)) -->
+  <path d="M44 82 L55 82 L60 75 L66 86 L71 82 L84 82"
+        fill="none" stroke="#34D399" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Status LED dot -->
+  <circle cx="64" cy="34" r="3" fill="#34D399"/>
+</svg>
